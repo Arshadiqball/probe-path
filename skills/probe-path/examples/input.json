@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "/health",
+    "/ready"
+  ],
+  "used": [
+    "/health"
+  ]
+}
